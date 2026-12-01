@@ -1,0 +1,15 @@
+---
+layout: blog
+title: Blog
+description: Posts by Zhengping Jiang.
+---
+<h1>Blog</h1>
+<ul class="list">
+  {% for post in site.posts %}
+  <li>
+    <a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>
+    <span><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%B %-d, %Y' }}</time></span>
+    {% if post.description %}<span>{{ post.description | escape }}</span>{% endif %}
+  </li>
+  {% endfor %}
+</ul>
