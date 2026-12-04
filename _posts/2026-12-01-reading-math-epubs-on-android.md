@@ -3,17 +3,17 @@ layout: post
 title: Reading math EPUBs on Android
 description: Enlarge a Gaussian integral in Pubbo, highlight it with the paragraph below, and open it again from Saved. Includes a free sample EPUB.
 author: Zhengping Jiang
-image: /pubbo/math-demo/reading-math.jpg
+image: https://pubbo-reader.github.io/math-demo/reading-math.jpg
 ---
 
 The bell curve stretches forever in both directions, yet the area under it is finite. I made a short EPUB about the Gaussian integral to show how I read a page like this on my phone.
 
-<video controls playsinline preload="none" width="720" height="900" style="display:block;width:100%;max-width:30rem;height:auto;margin:1.25rem auto" poster="{{ '/pubbo/math-demo/reading-math.jpg' | relative_url }}" aria-label="Twenty-second demo of enlarging, highlighting, and reopening the Gaussian integral in Pubbo">
-  <source src="{{ '/pubbo/math-demo/reading-math.mp4' | relative_url }}" type="video/mp4">
-  <a href="{{ '/pubbo/math-demo/reading-math.mp4' | relative_url }}">Download the 20-second demo</a>
+<video controls playsinline preload="none" width="720" height="900" style="display:block;width:100%;max-width:30rem;height:auto;margin:1.25rem auto" poster="https://pubbo-reader.github.io/math-demo/reading-math.jpg" aria-label="Twenty-second demo of enlarging, highlighting, and reopening the Gaussian integral in Pubbo">
+  <source src="https://pubbo-reader.github.io/math-demo/reading-math.mp4" type="video/mp4">
+  <a href="https://pubbo-reader.github.io/math-demo/reading-math.mp4">Download the 20-second demo</a>
 </video>
 
-[Download the sample EPUB: *Notes on Probability*]({{ '/pubbo/math-demo/gaussian-integral.epub' | relative_url }}). Open it in Pubbo and try the same page offline, without an account.
+[Download the sample EPUB: *Notes on Probability*](https://pubbo-reader.github.io/math-demo/gaussian-integral.epub). Open it in Pubbo and try the same page offline, without an account.
 
 1. Open **Aa** and move **Text size** from 100% to 135%. The integral grows along with the words around it.
 2. Press and hold the integral, then drag the end handle through the explanation below. Tap **Highlight** and pick a color.
